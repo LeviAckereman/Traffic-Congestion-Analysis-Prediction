@@ -1,3 +1,26 @@
+---
+
+SQL Data Engineering Pipeline
+
+In addition to the Python-based analysis, the data engineering pipeline was
+implemented using MySQL to demonstrate SQL-first data integration.
+
+Key SQL Steps
+- Created a dedicated schema for traffic congestion analysis
+- Cleaned and standardized raw traffic datetime fields
+- Imported external historical weather data for Pune (Open-Meteo)
+- Standardized weather schema and units
+- Joined traffic and weather data using datetime alignment
+- Validated row counts and data consistency
+
+
+SQL Scripts
+All SQL scripts used for table creation, cleaning, validation, and integration
+are available in the `/sql` directory.
+
+
+
+
 Traffic Congestion Analysis & Prediction
 Overview
 
